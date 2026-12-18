@@ -1,0 +1,57 @@
+{
+  "seed": 8934869549193013407,
+  "sizes": [
+    65,
+    129,
+    193
+  ],
+  "repeats": 11,
+  "tolerance": "abs_tol=1e-9, rel_tol=1e-9",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "compiler": "gcc (Rev7, Built by MSYS2 project) 16.2.0",
+  "flags": "-O2 -std=c11 -shared (C2 may include source-level optimization pragmas)",
+  "sha256": {
+    "baseline": "b7bc70948d0866e42440a9b5b541adc007e8bfc40fcfd229979819157d5f2c75",
+    "C2": "8b8aef90264c5a85d4014ac125326ba08e11ec78a5a9108cb9ecd78392dec000",
+    "D2": "bcf9203a028b69434c4b0fa0b6647a5633e02e4c286f1f47828d598d80959405"
+  },
+  "correctness": {
+    "baseline_65": {
+      "passed": true,
+      "failed_cells": 0
+    },
+    "C2_65": {
+      "passed": true,
+      "failed_cells": 0
+    },
+    "D2_65": {
+      "passed": true,
+      "failed_cells": 0
+    },
+    "baseline_129": {
+      "passed": true,
+      "failed_cells": 0
+    },
+    "C2_129": {
+      "passed": true,
+      "failed_cells": 0
+    },
+    "D2_129": {
+      "passed": true,
+      "failed_cells": 0
+    },
+    "baseline_193": {
+      "passed": true,
+      "failed_cells": 0
+    },
+    "C2_193": {
+      "passed": true,
+      "failed_cells": 0
+    },
+    "D2_193": {
+      "passed": true,
+      "failed_cells": 0
+    }
+  }
+}
